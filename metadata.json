@@ -1,0 +1,10 @@
+{
+  "uuid": "navigation@cafinatedowl",
+  "name": "Navigation toggles",
+  "description": "Quick Settings: ComputeMint, Caffeine, Pomodoro, GPU, VPN, Radio Mic, app audio mixer, and Study layout.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 1
+}
